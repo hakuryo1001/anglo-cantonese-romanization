@@ -1,5 +1,7 @@
 # Jyutping Character Lookup Tool
 
+> **Romanization tooling in this repo:** [`translate.py`](translate.py) maps Jyutping ↔ Anglicized spellings via [`mapping.json`](mapping.json). The rhyme keyed table lives in [`cantonese-finals-english-rhyme-guide.md`](cantonese-finals-english-rhyme-guide.md).
+
 A Python tool for finding Chinese characters based on their Cantonese pronunciation using Jyutping romanization. The tool provides comprehensive lookup results including exact matches, characters with the same initial, and characters with the same final.
 
 ## Features
